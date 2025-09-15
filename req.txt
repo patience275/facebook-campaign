@@ -1,0 +1,6 @@
+notebook
+jupyter
+matplotlb
+pandas
+scikit-learn
+streamlit
